@@ -1,0 +1,35 @@
+.main {
+    text-align: center;
+}
+
+.todo-main {
+    margin-top: 100px;
+    background-color: rgb(142, 142, 161);
+    width: 500px;
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 10px;
+}
+
+.todo-head input {
+    padding: 12px;
+    width: 300px;
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+.todo-head button {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    width: 100px;
+    outline: none;
+    padding: 12px;
+    border-radius: 5px;
+    margin-left: 12px;
+    border: 1px solid #fff;
+    cursor: pointer;
+}
